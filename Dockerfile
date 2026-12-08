@@ -5,7 +5,7 @@ WORKDIR /app
 
 COPY src/ ./src/
 
-RUN gcc -Wall -Wextra  src/main.c -o server
+RUN gcc -Wall -Wextra  src/*.c -o server
 
 # Create the final runtime enviroment.
 FROM debian:bookworm-slim
